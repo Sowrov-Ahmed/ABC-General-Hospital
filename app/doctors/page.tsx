@@ -1,0 +1,2 @@
+import { SectionHeading } from "@/components/section-heading"; import { DoctorDirectory } from "@/components/doctor-directory";
+export default function Doctors(){return <div className="container-shell py-16"><SectionHeading eyebrow="Specialist directory" title="Find a physician for your care." text="Search by name, specialty or department. The physician information below is illustrative demo data and must be verified against current BM&DC records before publication."/><div className="mt-10"><DoctorDirectory/></div></div>}

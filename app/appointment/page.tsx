@@ -1,0 +1,2 @@
+import { SectionHeading } from "@/components/section-heading"; import { AppointmentForm } from "@/components/appointment-form";
+export default function Appointment(){return <div className="container-shell py-16"><SectionHeading center eyebrow="Appointment booking" title="Plan your visit in a few simple steps." text="Choose specialist care or a preventive health checkup. A reference code is generated immediately for this demo booking request."/><div className="mt-10"><AppointmentForm/></div></div>}
